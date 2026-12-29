@@ -556,6 +556,12 @@
                 APS PLANNER BALI — Database toko & driver tersimpan otomatis di browser (localStorage).
             </p>
             <div class="flex flex-wrap items-center gap-2">
+                <button type="button" onclick="loadRemoteDatabaseJSON(true)" class="px-3 py-1.5 text-xs font-semibold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 rounded-lg border border-indigo-200 transition">
+                    Muat Ulang dari GitHub
+                </button>
+                <button type="button" onclick="exportDatabaseJSON()" class="px-3 py-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-lg border border-emerald-200 transition">
+                    Export database.json (GitHub)
+                </button>
                 <button type="button" onclick="exportBackupJSON()" class="px-3 py-1.5 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg border border-slate-200 transition">
                     Export Backup JSON
                 </button>
@@ -1027,6 +1033,7 @@
             renderScheduleDayButtons();
             onRecDateChange();
             switchTab('batch');
+            loadRemoteDatabaseJSON(false);
 
             document.addEventListener('click', (e) => {
                 if (!e.target.closest('#rec-search-input') && !e.target.closest('#rec-autocomplete-dropdown')) {
@@ -2413,6 +2420,64 @@
         }
 
         // --- BACKUP JSON ---
+        // --- SINKRONISASI DATABASE GITHUB (./database.json) ---
+        async function loadRemoteDatabaseJSON(manual = false) {
+            // Skip fetch when opened directly via file:// to avoid CORS errors
+            if (window.location.protocol === 'file:') {
+                if (manual) showToast('Fitur muat dari GitHub aktif saat web dibuka di GitHub Pages (http/https).', 'error');
+                return;
+            }
+            try {
+                const res = await fetch(`./database.json?v=${Date.now()}`, { cache: 'no-store' });
+                if (!res.ok) {
+                    if (manual) showToast('File database.json belum ditemukan di repository GitHub.', 'error');
+                    return;
+                }
+                const parsed = await res.json();
+                let updated = false;
+
+                if (parsed.driverMeta && typeof parsed.driverMeta === 'object' && Object.keys(parsed.driverMeta).length > 0) {
+                    driverMeta = parsed.driverMeta;
+                    updated = true;
+                }
+                if (Array.isArray(parsed.storesDB) && parsed.storesDB.length > 0) {
+                    const validStores = parsed.storesDB.filter(s => s && s.name && s.area && s.day && s.driver);
+                    if (validStores.length > 0) {
+                        storesDB = validStores;
+                        isCustomStores = true;
+                        updated = true;
+                    }
+                }
+
+                if (updated) {
+                    saveAllData();
+                    refreshAllViews();
+                    const badge = document.getElementById('db-source-badge');
+                    if (badge) {
+                        badge.textContent = 'GitHub Sync';
+                        badge.className = 'text-[10px] font-semibold px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-800 border border-indigo-200';
+                    }
+                    if (manual) showToast(`Database terbaru dari GitHub dimuat (${storesDB.length} toko).`);
+                } else if (manual) {
+                    showToast('Isi database.json di GitHub kosong atau tidak valid.', 'error');
+                }
+            } catch (err) {
+                if (manual) showToast('Gagal memuat database.json dari GitHub.', 'error');
+            }
+        }
+
+        function exportDatabaseJSON() {
+            const payload = { app: 'APS PLANNER BALI', version: '2.4', updatedAt: new Date().toISOString(), storesDB, isCustomStores: true, driverMeta };
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'database.json';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('File database.json diunduh! Upload ke GitHub untuk update semua pengguna.');
+        }
+
         function exportBackupJSON() {
             const payload = { app: 'APS PLANNER BALI', version: '2.4', exportedAt: new Date().toISOString(), storesDB, isCustomStores, driverMeta };
             const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
