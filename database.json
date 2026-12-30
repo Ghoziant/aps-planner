@@ -1,8 +1,16 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.6",
-  "updatedAt": "2026-12-30T04:02:32.978Z",
+  "updatedAt": "2026-12-30T05:23:27.083Z",
   "storesDB": [
+    {
+      "name": "MURNI DALUNG",
+      "custId": "1000044610",
+      "sapCode": "1000044610",
+      "area": "KUTA UTARA",
+      "day": "SELASA",
+      "driver": "RIFKI"
+    },
     {
       "custId": "1000037999",
       "sapCode": "",
