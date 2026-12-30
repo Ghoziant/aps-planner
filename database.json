@@ -1,8 +1,16 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.6",
-  "updatedAt": "2026-12-30T05:29:03.402Z",
+  "updatedAt": "2026-12-30T05:30:04.514Z",
   "storesDB": [
+    {
+      "name": "MURNI SESETAN",
+      "custId": "1000071295",
+      "sapCode": "1000071295",
+      "area": "DENPASAR SELATAN",
+      "day": "SENIN",
+      "driver": "ALFIAN"
+    },
     {
       "name": "MURNI TUKAD PAKERISAN",
       "custId": "1000076656",
