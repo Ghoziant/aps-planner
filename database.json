@@ -1,7 +1,7 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.4",
-  "exportedAt": "2026-12-29T12:58:00.900Z",
+  "updatedAt": "2026-12-30T00:15:33.491Z",
   "storesDB": [
     {
       "custId": "1000037999",
@@ -6505,7 +6505,7 @@
       "name": "BERLIAN COSMETIC",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6513,7 +6513,7 @@
       "name": "JEGEG BAGUS MART",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6521,7 +6521,7 @@
       "name": "RUMAH COSMETIK BUSUNGBIU",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6529,7 +6529,7 @@
       "name": "TOKO TIRTAYASA",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6537,7 +6537,7 @@
       "name": "ANUGRAH MUSI",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6545,7 +6545,7 @@
       "name": "CV. ADI LESTARI",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6553,7 +6553,7 @@
       "name": "DHARMA JAYA GEROKGAK",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6561,7 +6561,7 @@
       "name": "RUMAH KADO",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6569,7 +6569,7 @@
       "name": "TOKO BASMALAH GROKGAK",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6577,7 +6577,7 @@
       "name": "TOKO SIWI",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6585,7 +6585,7 @@
       "name": "BEAUTY SHOP",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6593,7 +6593,7 @@
       "name": "CV. QUEEN BIKIN CANTIK, CV QUEEN BIKIN CANTIK SERIRIT",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6601,7 +6601,7 @@
       "name": "CLANDY'S GROSIR - SERIRIT",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6609,7 +6609,7 @@
       "name": "PUTRI SHINTA 1 SERIRIT",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6617,7 +6617,7 @@
       "name": "DIA DIO",
       "area": "SUKASADA",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6625,7 +6625,7 @@
       "name": "TOKO GANESHA",
       "area": "SUKASADA",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6633,7 +6633,7 @@
       "name": "TOKO PANCA WARNA",
       "area": "SUKASADA",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6641,7 +6641,7 @@
       "name": "TOKO PANJI RAYA",
       "area": "SUKASADA",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6649,7 +6649,7 @@
       "name": "CV. SELALU BERSYUKUR, YEPPA SERIRIT",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6657,7 +6657,7 @@
       "name": "ANEKA CELL",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6665,7 +6665,7 @@
       "name": "BANYUATIS MINIMART",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6673,7 +6673,7 @@
       "name": "MANTARI MART",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6681,7 +6681,7 @@
       "name": "MY STORE",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6689,7 +6689,7 @@
       "name": "PUTRA RAHAYU",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6697,7 +6697,7 @@
       "name": "SRC SARI RESTU",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6705,7 +6705,7 @@
       "name": "SUARTAYA",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6713,7 +6713,7 @@
       "name": "TOKO AGUS",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6721,7 +6721,7 @@
       "name": "TOKO AGUS 2 TEMUKUS",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6729,7 +6729,7 @@
       "name": "TOKO CITRA KIRANA",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6737,7 +6737,7 @@
       "name": "TOKO GEDONG",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6745,7 +6745,7 @@
       "name": "TOKO MADE BULELENG",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6753,7 +6753,7 @@
       "name": "TOKO REJEKI LOVINA",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6761,7 +6761,7 @@
       "name": "TOKO TAMAN AYU",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6769,7 +6769,7 @@
       "name": "WARUNG GITA",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6777,7 +6777,7 @@
       "name": "TOKO CHERIA",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6785,7 +6785,7 @@
       "name": "YULIA MART",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6793,7 +6793,7 @@
       "name": "TOKO ADI AMERTA",
       "area": "BULELENG",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6801,7 +6801,7 @@
       "name": "TOKO MURAH JAYA",
       "area": "BULELENG",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6809,7 +6809,7 @@
       "name": "TOKO NOVIA",
       "area": "BULELENG",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6817,7 +6817,7 @@
       "name": "TOKO VIENNA",
       "area": "BULELENG",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6825,7 +6825,7 @@
       "name": "UD. SIMPEN",
       "area": "BULELENG",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6833,7 +6833,7 @@
       "name": "TOKO BONI ARTA TUKADMUNGGA",
       "area": "BULELENG",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6841,7 +6841,7 @@
       "name": "MENTARI BALI",
       "area": "BUSUNGBIU",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6849,7 +6849,7 @@
       "name": "MM MAILAKU",
       "area": "BUSUNGBIU",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6857,7 +6857,7 @@
       "name": "ASTINA INDO RAYA, PT ASTINA INDO RAYA",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6865,7 +6865,7 @@
       "name": "LAIS FASHION",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6873,7 +6873,7 @@
       "name": "LUMBUNG EMAS",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6881,7 +6881,7 @@
       "name": "NODYA SARI",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6889,7 +6889,7 @@
       "name": "PUTRA NADI",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6897,7 +6897,7 @@
       "name": "TARUNA MART PEMUTERAN",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6905,7 +6905,7 @@
       "name": "TOKO BANI JAYA GEROKGAK",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6913,7 +6913,7 @@
       "name": "TOKO GARWIN",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6921,7 +6921,7 @@
       "name": "TOKO RISKY BAHARI",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6929,7 +6929,7 @@
       "name": "TOSERBA CEMPAKA 2",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6937,7 +6937,7 @@
       "name": "T'SHOPE GROKGAK",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6945,7 +6945,7 @@
       "name": "T'SHOPE PATAS",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6953,7 +6953,7 @@
       "name": "UD. APTA MEDIA",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6961,7 +6961,7 @@
       "name": "UD LUHUR",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6969,7 +6969,7 @@
       "name": "BERKAT ILAHI",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6977,7 +6977,7 @@
       "name": "TIRTA LUHUR MINI MART",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6985,7 +6985,7 @@
       "name": "TOKO MANIK REJEKI PEMUTERAN",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -6993,7 +6993,7 @@
       "name": "TOKO ZASKIA JAYA",
       "area": "GEROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7001,7 +7001,7 @@
       "name": "BUMDES RINGDIKIT",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7009,7 +7009,7 @@
       "name": "CALLALUNA BEAUTY",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7017,7 +7017,7 @@
       "name": "HERO CELL",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7025,7 +7025,7 @@
       "name": "MM MAILAKU 2",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7033,7 +7033,7 @@
       "name": "RAMADA",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7041,7 +7041,7 @@
       "name": "SENON MART RINGDIKIT",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7049,7 +7049,7 @@
       "name": "TOKO CINDY",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7057,7 +7057,7 @@
       "name": "TOKO RAHAYU BUBUNAN",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7065,7 +7065,7 @@
       "name": "PRIMA JAYA",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7073,7 +7073,7 @@
       "name": "TOKO SUAR KALIANGET",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7081,7 +7081,7 @@
       "name": "MM MAILAKU LOKAPAKSA",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7089,7 +7089,7 @@
       "name": "TOKO KIRANA LOVINA",
       "area": "SUKASADA",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7097,7 +7097,7 @@
       "name": "TOKO KIRANA SELAT",
       "area": "SUKASADA",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7105,7 +7105,7 @@
       "name": "TOKO R&R PENYABANGAN",
       "area": "GROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7113,7 +7113,7 @@
       "name": "SRI SEDANA seririt",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7121,7 +7121,7 @@
       "name": "UD MELATI",
       "area": "SERIRIT",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7129,7 +7129,7 @@
       "name": "AYU DEWATA",
       "area": "GROKGAK",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7137,7 +7137,7 @@
       "name": "TOKO D KASIH banyuatis",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7145,7 +7145,7 @@
       "name": "MINI MARKET MURNI",
       "area": "BUSUNG BIU",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7153,7 +7153,7 @@
       "name": "TOKO BINTANG JAYA banyuatis",
       "area": "BANJAR",
       "day": "KAMIS",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7161,7 +7161,7 @@
       "name": "CV MAARIF SEJAHTERA ABADI, BANDUNG COLLECTION SINGARAJA AHMAD YANI",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7169,7 +7169,7 @@
       "name": "CV MAARIF SEJAHTERA ABADI, BANDUNG COLLECTION SINGARAJA SURAPATI",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7177,7 +7177,7 @@
       "name": "CV. SELALU BERSYUKUR",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7185,7 +7185,7 @@
       "name": "WISTA",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7193,7 +7193,7 @@
       "name": "CEMPAKA MART SARI MEKAR",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7201,7 +7201,7 @@
       "name": "FABOLOUS BARBERSHOP",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7209,7 +7209,7 @@
       "name": "KOSMETIK READY SGR",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7217,7 +7217,7 @@
       "name": "MDH MART",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7225,7 +7225,7 @@
       "name": "PARAS KOSMETIK",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7233,7 +7233,7 @@
       "name": "PARAS KOSMETIK 2",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7241,7 +7241,7 @@
       "name": "TOKO BULAN",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7249,7 +7249,7 @@
       "name": "TOKO CERIAAA",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7257,7 +7257,7 @@
       "name": "TOKO K MANDIRI",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7265,7 +7265,7 @@
       "name": "TOKO LAKSAMANA",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7273,7 +7273,7 @@
       "name": "UD. NAGA JAYA",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7281,7 +7281,7 @@
       "name": "UD. SARI",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7289,7 +7289,7 @@
       "name": "WARUNG ROMA",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7297,7 +7297,7 @@
       "name": "KOPERASI PEGAWAI NEGERI WERDHI YASA, KPN WERDHI YASA",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7305,7 +7305,7 @@
       "name": "VYA MART",
       "area": "BULELENG",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7313,7 +7313,7 @@
       "name": "RAMA MART BULELENG",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7321,7 +7321,7 @@
       "name": "TOKO HARTA GROSIR",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7329,7 +7329,7 @@
       "name": "TOKO MADE PANJI",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7337,7 +7337,7 @@
       "name": "TOKO PANJI BANGAH",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7345,7 +7345,7 @@
       "name": "TOKO UDAY PANJI",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7353,7 +7353,7 @@
       "name": "TOKO WIRA GUNA",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7361,7 +7361,7 @@
       "name": "TOSERBA CEMPAKA 1",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7369,7 +7369,7 @@
       "name": "UD SEGER",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7377,7 +7377,7 @@
       "name": "UD SEJAHTERA",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7385,7 +7385,7 @@
       "name": "MURAH JAYA BANGAH",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7393,7 +7393,7 @@
       "name": "TOKO KARUNIA SUKASADA",
       "area": "SUKASADA",
       "day": "SABTU",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7401,7 +7401,7 @@
       "name": "MAFE",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7409,7 +7409,7 @@
       "name": "REPUBLIK WANITA (REPWAN)",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7417,7 +7417,7 @@
       "name": "TOKO ABADI",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7425,7 +7425,7 @@
       "name": "SENTRAL RETAILINDO DEWATA, PEPITO MARKET SINGARAJA",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7433,7 +7433,7 @@
       "name": "CAHAYA BARU",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7441,7 +7441,7 @@
       "name": "ADI BIJHA",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7449,7 +7449,7 @@
       "name": "ARTHA TOSERBA (ARTOS)",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7457,7 +7457,7 @@
       "name": "PT. KEMBANG SARI ARTHA",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7465,7 +7465,7 @@
       "name": "TOKO KERTIASIH",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7473,7 +7473,7 @@
       "name": "KAMELINA COLECTION",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7481,7 +7481,7 @@
       "name": "NONA KOSMETIK",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7489,7 +7489,7 @@
       "name": "CV. SELALU BERSYUKUR, YEPPA KUBUTAMBAHAN",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7497,7 +7497,7 @@
       "name": "FAJAR INDAH",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7505,7 +7505,7 @@
       "name": "FEBBY SHOP",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7513,7 +7513,7 @@
       "name": "KARTIKA BULELENG",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7521,7 +7521,7 @@
       "name": "KUSUMA KOSMETIK BANYUNING",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7529,7 +7529,7 @@
       "name": "TOKO MADIA JAYA 2 BULELENG",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7537,7 +7537,7 @@
       "name": "TOKO MANIK GALIH",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7545,7 +7545,7 @@
       "name": "TOKO RITA",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7553,7 +7553,7 @@
       "name": "ASTITI MART",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7561,7 +7561,7 @@
       "name": "BALI JEGEG",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7569,7 +7569,7 @@
       "name": "BLUESMART",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7577,7 +7577,7 @@
       "name": "KUD KARMA BUMI AMERTA",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7585,7 +7585,7 @@
       "name": "ORIANA MINI MARKET",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7593,7 +7593,7 @@
       "name": "RAHAYU KUBUTAMBAHAN",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7601,7 +7601,7 @@
       "name": "SUSAN MART",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7609,7 +7609,7 @@
       "name": "TOKO AMANDHA",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7617,7 +7617,7 @@
       "name": "TOKO AMERTHA SARI",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7625,7 +7625,7 @@
       "name": "TOKO MESARI PAKISAN",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7633,7 +7633,7 @@
       "name": "TOKO PURNAWAN",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7641,7 +7641,7 @@
       "name": "TOKO PUTRA PANDE",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7649,7 +7649,7 @@
       "name": "TOKO WIDIASIH TAMBLANG",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7657,7 +7657,7 @@
       "name": "TOKO YUDIARTA KUBUTAMBAHAN",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7665,7 +7665,7 @@
       "name": "WARUNG EKA PERDANA",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7673,7 +7673,7 @@
       "name": "WIDHI PUTRA",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7681,7 +7681,7 @@
       "name": "DEWATA JAYA MART",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7689,7 +7689,7 @@
       "name": "TOKO WIDHI JAYA PAKISAN",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7697,7 +7697,7 @@
       "name": "EDIE ARTA MART (EA MART)",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7705,7 +7705,7 @@
       "name": "TOKO BINTANG FORTUNE",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7713,7 +7713,7 @@
       "name": "TOKO BU SRI",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7721,7 +7721,7 @@
       "name": "TOKO TUMPANG SARI",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7729,7 +7729,7 @@
       "name": "MR. MART KEROBOKAN",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7737,7 +7737,7 @@
       "name": "RATU MART SAWAN",
       "area": "SAWAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7745,7 +7745,7 @@
       "name": "DOUBLE “B”",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7753,7 +7753,7 @@
       "name": "INZAN SHOP",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7761,7 +7761,7 @@
       "name": "KHARISMA SHOP",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7769,7 +7769,7 @@
       "name": "KODOMO MART",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7777,7 +7777,7 @@
       "name": "MM MAIN MART",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7785,7 +7785,7 @@
       "name": "PEPITA",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7793,7 +7793,7 @@
       "name": "SRC SARI ARTA",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7801,7 +7801,7 @@
       "name": "SUMIATI",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7809,7 +7809,7 @@
       "name": "TOKO RA PEGONJONGAN",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7817,7 +7817,7 @@
       "name": "TOKO SASKIA TEJAKULA",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7825,7 +7825,7 @@
       "name": "TOKO SUMIATI MADENAN",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7833,7 +7833,7 @@
       "name": "UKM MART",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7841,7 +7841,7 @@
       "name": "UKM MART 2",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7849,7 +7849,7 @@
       "name": "RANGGA MART BONDALEM",
       "area": "TEJAKULA",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7857,7 +7857,7 @@
       "name": "DWI DARMA petandakan",
       "area": "BULELENG",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7865,7 +7865,7 @@
       "name": "TOKO ARJUNA bulian",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7873,7 +7873,7 @@
       "name": "PARISTA KOSMETIK tamblang",
       "area": "KUBUTAMBAHAN",
       "day": "SELASA",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7881,7 +7881,7 @@
       "name": "CV. MURNI SINGARAJA",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7889,7 +7889,7 @@
       "name": "CV. QUEEN BIKIN CANTIK, CV. QUEEN BIKIN CANTIK",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7897,7 +7897,7 @@
       "name": "FORTUNA SINGARAJA",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7905,7 +7905,7 @@
       "name": "CLANDY'S GROSIR - SINGARAJA 1",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7913,7 +7913,7 @@
       "name": "CLANDY'S GROSIR - SINGARAJA 2",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7921,7 +7921,7 @@
       "name": "CLANDY'S GROSIR - SINGARAJA 3",
       "area": "BULELENG",
       "day": "SENIN",
-      "driver": "ALDO"
+      "driver": "ALIP"
     },
     {
       "custId": "",
@@ -7929,7 +7929,7 @@
       "name": "BATANG SHOP",
       "area": "ABANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7937,7 +7937,7 @@
       "name": "SOLALUNA MART AMED",
       "area": "ABANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7945,7 +7945,7 @@
       "name": "UD BINTANG,KERTA MANDALA",
       "area": "ABANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7953,7 +7953,7 @@
       "name": "UD ELOK",
       "area": "ABANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7961,7 +7961,7 @@
       "name": "UD ELOK TISTA",
       "area": "ABANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7969,7 +7969,7 @@
       "name": "UD GAYATRI II",
       "area": "ABANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7977,7 +7977,7 @@
       "name": "WIDI YOGA MART",
       "area": "ABANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7985,7 +7985,7 @@
       "name": "JATI CELL",
       "area": "ABANG",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -7993,7 +7993,7 @@
       "name": "TOKO RAHAYU JAYA",
       "area": "ABANG",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8001,7 +8001,7 @@
       "name": "BALI CELL",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8009,7 +8009,7 @@
       "name": "BELA COLLECTION",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8017,7 +8017,7 @@
       "name": "PALEN PUJA BANGLI",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8025,7 +8025,7 @@
       "name": "TOKO GITA BANGLI",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8033,7 +8033,7 @@
       "name": "TOKO KOMANG U",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8041,7 +8041,7 @@
       "name": "TOKO M3",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8049,7 +8049,7 @@
       "name": "TOKO RANI BANGLI",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8057,7 +8057,7 @@
       "name": "TOKO SHANKARA",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8065,7 +8065,7 @@
       "name": "UD. DIANI",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8073,7 +8073,7 @@
       "name": "WAYAN PUJAWATI KOSMETIK BANGLI",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8081,7 +8081,7 @@
       "name": "WAYAN SALON",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8089,7 +8089,7 @@
       "name": "UD SABAR",
       "area": "BANGLI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8097,7 +8097,7 @@
       "name": "GINARA BARBER SHOP",
       "area": "BANJARANGKAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8105,7 +8105,7 @@
       "name": "NAPURA",
       "area": "BANJARANGKAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8113,7 +8113,7 @@
       "name": "PT MITRA GEMA SANTI",
       "area": "BANJARANGKAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8121,7 +8121,7 @@
       "name": "TOKO GUNUNG MERTA JAYA",
       "area": "BANJARANGKAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8129,7 +8129,7 @@
       "name": "WARUNG DE LABA",
       "area": "BANJARANGKAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8137,7 +8137,7 @@
       "name": "ASIA MART KLUNGKUNG",
       "area": "BANJARANGKAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8145,7 +8145,7 @@
       "name": "TOKO JINGGO CELL BAKAS",
       "area": "BANJARANGKAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8153,7 +8153,7 @@
       "name": "ARUNIA MART",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8161,7 +8161,7 @@
       "name": "B MART BEBANDEM",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8169,7 +8169,7 @@
       "name": "DJ MART",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8177,7 +8177,7 @@
       "name": "DONG DONG MART",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8185,7 +8185,7 @@
       "name": "KANTRI AYU KOSMETIK",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8193,7 +8193,7 @@
       "name": "KOPERASI UNIT DESA BEBANDEM",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8201,7 +8201,7 @@
       "name": "MIKA MM SELAT",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8209,7 +8209,7 @@
       "name": "PRASASTI MINI MARKET",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8217,7 +8217,7 @@
       "name": "SRC AMRETA MART",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8225,7 +8225,7 @@
       "name": "SURYA MART",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8233,7 +8233,7 @@
       "name": "TOKO KIOS GEDE",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8241,7 +8241,7 @@
       "name": "UD PRASASTI TUNGGAK",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8249,7 +8249,7 @@
       "name": "UD SARI AGUNG",
       "area": "BEBANDEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8257,7 +8257,7 @@
       "name": "SS MART KLUNGKUNG",
       "area": "DAWAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8265,7 +8265,7 @@
       "name": "SUTHA SARI",
       "area": "DAWAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8273,7 +8273,7 @@
       "name": "AGUNG YAMA GROSIR",
       "area": "DAWAN",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8281,7 +8281,7 @@
       "name": "BALI SWARI MART",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8289,7 +8289,7 @@
       "name": "BEELONG SHOP",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8297,7 +8297,7 @@
       "name": "BULAN MART",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8305,7 +8305,7 @@
       "name": "DEPO TRI KURNIA",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8313,7 +8313,7 @@
       "name": "DIVA MART",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8321,7 +8321,7 @@
       "name": "GEMINI SHOP",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8329,7 +8329,7 @@
       "name": "KENCANA JASRI",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8337,7 +8337,7 @@
       "name": "KIOS PURIATI",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8345,7 +8345,7 @@
       "name": "KITTA SHOP",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8353,7 +8353,7 @@
       "name": "LOVIE BABY SHOP KARANGASEM",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8361,7 +8361,7 @@
       "name": "MITRA N' MART",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8369,7 +8369,7 @@
       "name": "PRANDIS MART",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8377,7 +8377,7 @@
       "name": "RYAN MART KARANGASEM",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8385,7 +8385,7 @@
       "name": "SALON ARTA BEAUTY",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8393,7 +8393,7 @@
       "name": "SHINE STORE",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8401,7 +8401,7 @@
       "name": "SRC PARADISE SHOP",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8409,7 +8409,7 @@
       "name": "SRI KEMBANG MART",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8417,7 +8417,7 @@
       "name": "SUNSHINE MINI MARKET",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8425,7 +8425,7 @@
       "name": "TENTENKU PASTI JAYA",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8433,7 +8433,7 @@
       "name": "TOKO KETEMU LAGI",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8441,7 +8441,7 @@
       "name": "TOKO SURYA KARANGASEM",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8449,7 +8449,7 @@
       "name": "TOKO SURYA PADANGKERTA",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8457,7 +8457,7 @@
       "name": "UD. KRISNA, I PUTU SUBAGIA",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8465,7 +8465,7 @@
       "name": "WARUNG ANDIKA",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8473,7 +8473,7 @@
       "name": "CLANDY'S GROSIR - KARANG ASEM",
       "area": "KARANG ASEM",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8481,7 +8481,7 @@
       "name": "TOKO ATIKA",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8489,7 +8489,7 @@
       "name": "UD. BABE",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8497,7 +8497,7 @@
       "name": "UD. MIKRO - AHMAD YANI",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8505,7 +8505,7 @@
       "name": "UD. MIKRO - KARANGASEM",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8513,7 +8513,7 @@
       "name": "JASRI MART - KARANGASEM",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8521,7 +8521,7 @@
       "name": "LISTYA KOSMETIK",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8529,7 +8529,7 @@
       "name": "RAYA PONSEL",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8537,7 +8537,7 @@
       "name": "SARI MULYA",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8545,7 +8545,7 @@
       "name": "TOKO SARI ABADI",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8553,7 +8553,7 @@
       "name": "TOSERBA SERAYA",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8561,7 +8561,7 @@
       "name": "UD. ARTA SARI",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8569,7 +8569,7 @@
       "name": "UJUNG MART",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8577,7 +8577,7 @@
       "name": "TOKO BERKAH SARI PERTIMA",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8585,7 +8585,7 @@
       "name": "TOKO RAHAYU PERTIMA",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8593,7 +8593,7 @@
       "name": "CV. MAWAR SARI BALI RETAIL, CV.MAWAR SARI BALI RETAIL",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8601,7 +8601,7 @@
       "name": "D'THA KARANGASEM",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8609,7 +8609,7 @@
       "name": "I GUSTI RAI YASA",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8617,7 +8617,7 @@
       "name": "LOTUS GROCERY KARANGASEM",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8625,7 +8625,7 @@
       "name": "TOKO AYU AMLAPURA",
       "area": "KARANG ASEM",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8633,7 +8633,7 @@
       "name": "BI MART KINTAMANI",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8641,7 +8641,7 @@
       "name": "CICI MART",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8649,7 +8649,7 @@
       "name": "LAMPU AYU",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8657,7 +8657,7 @@
       "name": "SARI MART KINTAMANI",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8665,7 +8665,7 @@
       "name": "TOKO ARDANA",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8673,7 +8673,7 @@
       "name": "TOKO MARUTI",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8681,7 +8681,7 @@
       "name": "TOKO MS",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8689,7 +8689,7 @@
       "name": "TOKO SRI NADI",
       "area": "KINTAMANI",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8697,7 +8697,7 @@
       "name": "CIKAMA BANGLI",
       "area": "KINTAMANI",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8705,7 +8705,7 @@
       "name": "MUTIARA PERMAI KLUNGKUNG",
       "area": "KLUNGKUNG",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8713,7 +8713,7 @@
       "name": "BANDUNG STORE KLUNGKUNG",
       "area": "KLUNGKUNG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8721,7 +8721,7 @@
       "name": "CAHAYA MELATI TOKO, SEREGIG INYOMAN. DRH",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8729,7 +8729,7 @@
       "name": "GEK COSMETIC",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8737,7 +8737,7 @@
       "name": "INTAN MART",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8745,7 +8745,7 @@
       "name": "MULIA SARI MART",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8753,7 +8753,7 @@
       "name": "NH MART KLUNGKUNG",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8761,7 +8761,7 @@
       "name": "SWALAYAN MINI, KOP. PASAR SRIKANDI KLUNGKUNG",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8769,7 +8769,7 @@
       "name": "TOKO BISMA",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8777,7 +8777,7 @@
       "name": "TOKO BISMA 2",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8785,7 +8785,7 @@
       "name": "TOKO INDRA JAYA",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8793,7 +8793,7 @@
       "name": "TOKO NARA",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8801,7 +8801,7 @@
       "name": "TOKO SARI RAMA",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8809,7 +8809,7 @@
       "name": "UD SRI SEDANA",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8817,7 +8817,7 @@
       "name": "XDRASS KLUNGKUNG",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8825,7 +8825,7 @@
       "name": "CV. KAYUN PENIDA",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8833,7 +8833,7 @@
       "name": "DEWA AYU SHOP",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8841,7 +8841,7 @@
       "name": "CLANDY'S GROSIR - KLUNGKUNG",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8849,7 +8849,7 @@
       "name": "SUPERMARKET INTI, KOP. PASAR SRIKANDI KLUNGKUNG",
       "area": "KLUNGKUNG",
       "day": "SENIN",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8857,7 +8857,7 @@
       "name": "ADYA UTAMA KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8865,7 +8865,7 @@
       "name": "CENING BAGUS KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8873,7 +8873,7 @@
       "name": "FAMILY MART",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8881,7 +8881,7 @@
       "name": "HK SHOP",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8889,7 +8889,7 @@
       "name": "INTAN MART KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8897,7 +8897,7 @@
       "name": "KUD SARI BUMI KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8905,7 +8905,7 @@
       "name": "PA' GITAR KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8913,7 +8913,7 @@
       "name": "SRI SEDANA KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8921,7 +8921,7 @@
       "name": "SURYA DEWATA KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8929,7 +8929,7 @@
       "name": "TOKO ALEXSIN",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8937,7 +8937,7 @@
       "name": "TOKO ALITA",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8945,7 +8945,7 @@
       "name": "TOKO ALITA 2",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8953,7 +8953,7 @@
       "name": "TOKO DWIKA TIANYAR",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8961,7 +8961,7 @@
       "name": "TOKO FAJAR KETILANG",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8969,7 +8969,7 @@
       "name": "TOKO GUNUNG SARI KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8977,7 +8977,7 @@
       "name": "TOKO KRESNA MUNTI",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8985,7 +8985,7 @@
       "name": "TOKO MULYA FM KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -8993,7 +8993,7 @@
       "name": "TOKO SHIMA",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9001,7 +9001,7 @@
       "name": "TOKO SURYA DEWATA TIANYAR",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9009,7 +9009,7 @@
       "name": "TOKO WAHYU KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9017,7 +9017,7 @@
       "name": "UD MARIATI",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9025,7 +9025,7 @@
       "name": "UD. VERARI",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9033,7 +9033,7 @@
       "name": "UD. WR. BATRING CELL",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9041,7 +9041,7 @@
       "name": "WARUNG GARNES",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9049,7 +9049,7 @@
       "name": "TOKO ASIH JAYA KUBU",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9057,7 +9057,7 @@
       "name": "TOKO MAHARANI TIANYAR",
       "area": "KUBU",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9065,7 +9065,7 @@
       "name": "ARTHA JAYA KARANGASEM",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9073,7 +9073,7 @@
       "name": "ASRI SHOP KARANGASEM",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9081,7 +9081,7 @@
       "name": "DANISH MART",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9089,7 +9089,7 @@
       "name": "DENIA BALI SHOP",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9097,7 +9097,7 @@
       "name": "SS MART KARANGASEM",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9105,7 +9105,7 @@
       "name": "TAMAN BUSANA 2",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9113,7 +9113,7 @@
       "name": "TOKO ARI JAYA",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9121,7 +9121,7 @@
       "name": "TUNAS MEKAR KARANGASEM",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9129,7 +9129,7 @@
       "name": "ULAKAN MINI MARKET",
       "area": "MANGGIS",
       "day": "KAMIS",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9137,7 +9137,7 @@
       "name": "APOTEK ANGAN3 FARMA (GROUP APOTEK ANGKOT SARI)",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9145,7 +9145,7 @@
       "name": "IRMA SHOP",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9153,7 +9153,7 @@
       "name": "MEKAR SARI MART",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9161,7 +9161,7 @@
       "name": "SARI JAYA MERTA",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9169,7 +9169,7 @@
       "name": "TAMAN BUSANA",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9177,7 +9177,7 @@
       "name": "TOKO NOVADY CELL",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9185,7 +9185,7 @@
       "name": "TOKO PUTRA KARANGASEM",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9193,7 +9193,7 @@
       "name": "UD PRADITHA KARANGASEM",
       "area": "MANGGIS",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9201,7 +9201,7 @@
       "name": "SAMARTA",
       "area": "RENDANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9209,7 +9209,7 @@
       "name": "SRC SURYA RENDANG",
       "area": "RENDANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9217,7 +9217,7 @@
       "name": "SRC TEKA RENDANG",
       "area": "RENDANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9225,7 +9225,7 @@
       "name": "TOKO KUSALA",
       "area": "RENDANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9233,7 +9233,7 @@
       "name": "WARUNG DARMA",
       "area": "RENDANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9241,7 +9241,7 @@
       "name": "NONA SHOP MENANGA",
       "area": "RENDANG",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9249,7 +9249,7 @@
       "name": "DI JUMAH MART",
       "area": "SELAT",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9257,7 +9257,7 @@
       "name": "LANGON MESARI",
       "area": "SELAT",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9265,7 +9265,7 @@
       "name": "SANJAYA MART",
       "area": "SELAT",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9273,7 +9273,7 @@
       "name": "SRC MW CELL",
       "area": "SELAT",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9281,7 +9281,7 @@
       "name": "SRC WARUNG FAJAR SELAT",
       "area": "SELAT",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9289,7 +9289,7 @@
       "name": "TOKO MADE",
       "area": "SELAT",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9297,7 +9297,7 @@
       "name": "TOKO SABAR SELAT KARANGASEM",
       "area": "SELAT",
       "day": "SABTU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9305,7 +9305,7 @@
       "name": "PT. PUTRA CAHAYA WIRAMA",
       "area": "SELAT",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9313,7 +9313,7 @@
       "name": "KRISNA MART",
       "area": "SELAT",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9321,7 +9321,7 @@
       "name": "UD GERIA MANDIRI",
       "area": "SELAT",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9329,7 +9329,7 @@
       "name": "WAYAN DANA",
       "area": "SELAT",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9337,7 +9337,7 @@
       "name": "KELIE KOSMETIK",
       "area": "SELAT",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9345,7 +9345,7 @@
       "name": "SUPERMARKET GEMILANG",
       "area": "SELAT",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9353,7 +9353,7 @@
       "name": "AMERTA WIRA JAYA",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9361,7 +9361,7 @@
       "name": "SAPUTRA MM SIDEMEN",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9369,7 +9369,7 @@
       "name": "SWASTIKA TENUN SELAT",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9377,7 +9377,7 @@
       "name": "TOKO AM",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9385,7 +9385,7 @@
       "name": "TOKO TEJA",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9393,7 +9393,7 @@
       "name": "WARUNG UMA ANYAR",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9401,7 +9401,7 @@
       "name": "SUMBER UTAMA SIDEMEN",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9409,7 +9409,7 @@
       "name": "UD AYU SIDEMEN",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9417,7 +9417,7 @@
       "name": "QIQI MART",
       "area": "SIDEMEN",
       "day": "SELASA",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9425,7 +9425,7 @@
       "name": "MERTHA SEDANA 221",
       "area": "SUSUT",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9433,7 +9433,7 @@
       "name": "RADITYA MART BANGLI",
       "area": "SUSUT",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -9441,7 +9441,7 @@
       "name": "TOKO MEDIA BEAUTY BANGLI",
       "area": "SUSUT",
       "day": "RABU",
-      "driver": "FADIL"
+      "driver": "ROBIN"
     },
     {
       "custId": "",
@@ -16262,11 +16262,6 @@
   ],
   "isCustomStores": true,
   "driverMeta": {
-    "ALDO": {
-      "region": "Buleleng",
-      "phone": "",
-      "color": "sky"
-    },
     "ALFIAN": {
       "region": "Denpasar",
       "phone": "",
@@ -16276,11 +16271,6 @@
       "region": "Gianyar",
       "phone": "",
       "color": "violet"
-    },
-    "FADIL": {
-      "region": "Karangasem, Bangli, Klungkung",
-      "phone": "",
-      "color": "emerald"
     },
     "JEFRI": {
       "region": "Badung/Kuta & Jembrana",
@@ -16301,6 +16291,16 @@
       "region": "Tabanan",
       "phone": "",
       "color": "teal"
+    },
+    "ALIP": {
+      "region": "Buleleng",
+      "phone": "",
+      "color": "sky"
+    },
+    "ROBIN": {
+      "region": "Karangasem, Bangli, Klungkung",
+      "phone": "",
+      "color": "emerald"
     }
   }
 }
