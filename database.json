@@ -1,7 +1,7 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.6",
-  "updatedAt": "2026-12-30T04:02:06.728Z",
+  "updatedAt": "2026-12-30T04:02:32.978Z",
   "storesDB": [
     {
       "custId": "1000037999",
@@ -16303,5 +16303,18 @@
       "color": "emerald"
     }
   },
-  "eventsDB": []
+  "eventsDB": [
+    {
+      "id": "ev-1798603350106-250j",
+      "title": "END YEAR SALE",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-31",
+      "pic": "ALL APS",
+      "category": "Promo & Event",
+      "status": "in_progress",
+      "color": "rose",
+      "progress": 0,
+      "notes": ""
+    }
+  ]
 }
