@@ -1,8 +1,16 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.6",
-  "updatedAt": "2026-12-30T05:23:27.083Z",
+  "updatedAt": "2026-12-30T05:26:33.359Z",
   "storesDB": [
+    {
+      "name": "MURNI SUMATERA",
+      "custId": "1000044132",
+      "sapCode": "1000044132",
+      "area": "Denpasar Barat",
+      "day": "SELASA",
+      "driver": "SURYA"
+    },
     {
       "name": "MURNI DALUNG",
       "custId": "1000044610",
