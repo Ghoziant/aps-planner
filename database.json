@@ -1,8 +1,16 @@
 {
   "app": "APS PLANNER BALI",
-  "version": "2.4",
-  "updatedAt": "2026-12-30T00:15:33.491Z",
+  "version": "2.5",
+  "updatedAt": "2026-12-30T03:27:31.251Z",
   "storesDB": [
+    {
+      "name": "TOKO APS",
+      "custId": "999999999",
+      "sapCode": "999999999",
+      "area": "ABIANSEMAL",
+      "day": "SENIN",
+      "driver": "RIFKI"
+    },
     {
       "custId": "1000037999",
       "sapCode": "",
