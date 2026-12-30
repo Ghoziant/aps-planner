@@ -1,8 +1,16 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.6",
-  "updatedAt": "2026-12-30T05:30:04.514Z",
+  "updatedAt": "2026-12-30T05:33:26.209Z",
   "storesDB": [
+    {
+      "name": "MURNI YEH AYA",
+      "custId": "1000044094",
+      "sapCode": "1000044094",
+      "area": "DENPASAR SELATAN",
+      "day": "SELASA",
+      "driver": "ALFIAN"
+    },
     {
       "name": "MURNI SESETAN",
       "custId": "1000071295",
