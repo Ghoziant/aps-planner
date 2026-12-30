@@ -1,7 +1,7 @@
 {
   "app": "APS PLANNER BALI",
-  "version": "2.5",
-  "updatedAt": "2026-12-30T03:32:37.615Z",
+  "version": "2.6",
+  "updatedAt": "2026-12-30T04:02:06.728Z",
   "storesDB": [
     {
       "custId": "1000037999",
@@ -16302,5 +16302,6 @@
       "phone": "",
       "color": "emerald"
     }
-  }
+  },
+  "eventsDB": []
 }
