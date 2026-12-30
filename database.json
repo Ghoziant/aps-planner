@@ -1,7 +1,7 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.5",
-  "updatedAt": "2026-12-30T03:30:56.645Z",
+  "updatedAt": "2026-12-30T03:31:35.591Z",
   "storesDB": [
     {
       "custId": "1000037999",
@@ -16294,7 +16294,7 @@
     },
     "ALIP": {
       "region": "Buleleng",
-      "phone": "",
+      "phone": "087789654017",
       "color": "sky"
     },
     "ROBIN": {
