@@ -1,7 +1,7 @@
 {
   "app": "APS PLANNER BALI",
   "version": "2.5",
-  "updatedAt": "2026-12-30T03:30:00.133Z",
+  "updatedAt": "2026-12-30T03:30:56.645Z",
   "storesDB": [
     {
       "custId": "1000037999",
@@ -16264,7 +16264,7 @@
   "driverMeta": {
     "ALFIAN": {
       "region": "Denpasar",
-      "phone": "",
+      "phone": "0821 32458094",
       "color": "indigo"
     },
     "ARDIAN": {
