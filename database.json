@@ -1,7 +1,7 @@
 {
   "app": "APS PLANNER BALI",
-  "version": "2.6",
-  "updatedAt": "2026-12-30T05:33:26.209Z",
+  "version": "3.0",
+  "updatedAt": "2026-12-30T06:22:09.755Z",
   "storesDB": [
     {
       "name": "MURNI YEH AYA",
@@ -16353,6 +16353,18 @@
       "category": "Promo & Event",
       "status": "in_progress",
       "color": "rose",
+      "progress": 0,
+      "notes": ""
+    },
+    {
+      "id": "ev-1798611726730-v7wz",
+      "title": "ANNIVERSARY MURNI SUPRATMAN",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "pic": "APS",
+      "category": "Promo & Event",
+      "status": "planned",
+      "color": "indigo",
       "progress": 0,
       "notes": ""
     }
