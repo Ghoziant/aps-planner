@@ -1,7 +1,7 @@
 {
   "app": "APS PLANNER BALI",
   "version": "3.0",
-  "updatedAt": "2026-12-30T19:02:42.599Z",
+  "updatedAt": "2026-12-31T02:24:47.827Z",
   "storesDB": [
     {
       "name": "MURNI YEH AYA",
@@ -16373,7 +16373,7 @@
       "title": "GALUNGAN SALE",
       "startDate": "2027-01-08",
       "endDate": "2027-01-12",
-      "pic": "",
+      "pic": "APS",
       "category": "Promo & Event",
       "status": "planned",
       "color": "amber",
